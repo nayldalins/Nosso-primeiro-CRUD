@@ -1,0 +1,73 @@
+/*Estilo geral da página*/
+body 
+{
+    font-family: Arial, sans-serif; /*fonte padrão*/
+    background-color: #f4f4f4; /*cor de fundo*/
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container central da aplicação*/
+.container 
+{
+    max-width: 500px; /* Largura máxima*/
+    margin: o auto; /* Centraliza na tela*/
+    background: white;
+    padding: 20px;
+    border-radius: 8px; /* Bordas arredondadas*/
+}
+
+/* Título*/
+h1 
+{
+    text-align: center;
+}
+
+/* Formulário*/
+form 
+{
+    display: flex; /* Deixa input e botão lado a lado*/
+    gap: 10px; /* Espaço entre eles*/
+    margin-bottom: 20px;
+}
+
+/* Campo de entrada*/
+input
+{
+    flex: 1; /*Ocupa todo espaço disponível*/
+    padding: 10px;
+    font-size: 16px;
+}
+
+/*Botões*/
+button
+{
+    padding: 10px;
+    cursor: pointer; /*Mostra mãozinha do passar o mouse*/
+}
+
+/*Lista*/
+ul
+{
+    list-style: none; /*Remove bolinhas*/
+    padding: 0;
+}
+
+/* Cada item da lista*/
+li
+{
+    display: flex;
+    justify-content: space-between; /* Nome de um lado botões do outro*/
+    align-items: center;
+    background: #eee;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Área dos botões (editar/excluir)*/
+.acoes
+{
+    display: flex;
+    gap: 5px;
+}
